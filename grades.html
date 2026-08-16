@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ผลการเรียน | ระบบบริการการศึกษา</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="brand">
+      <span class="brand-mark"><img src="picture/mjulogo.png" alt="ตราสัญลักษณ์มหาวิทยาลัยแม่โจ้"></span>
+      <span class="brand-text">
+        <strong>Maejo University</strong>
+        <small>มหาวิทยาลัยแม่โจ้</small>
+      </span>
+    </a>
+
+    <input type="checkbox" id="nav-toggle" class="nav-toggle">
+    <label for="nav-toggle" class="nav-toggle-label" aria-label="เปิดเมนู">
+      <span></span><span></span><span></span>
+    </label>
+
+    <nav class="site-nav" aria-label="เมนูหลัก">
+      <ul>
+        <li><a href="index.html">หน้าหลัก</a></li>
+        <li><a href="register.html">ลงทะเบียนเรียน</a></li>
+        <li><a href="grades.html" aria-current="page">ผลการเรียน</a></li>
+      </ul>
+      <div class="user-chip">
+        <span class="avatar">น</span>
+        <div>
+          <span class="user-name">นาย/นางสาว XXXXX XXXXX</span>
+          <span class="user-id">รหัส 69xxxxxxx</span>
+          <span class="user-major">คณะ xxx | สาขา xxx</span>
+        </div>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="container page-head">
+    <p class="eyebrow">ผลการเรียน</p>
+    <h1>ผลการเรียนของฉัน</h1>
+    <p>สรุปผลการเรียนรายภาคและสะสม พร้อมรายละเอียดเกรดแต่ละรายวิชา</p>
+  </section>
+
+  <section class="container term-tabs" aria-label="เลือกภาคเรียน">
+    <div class="tabs" role="tablist">
+      <button class="tab is-active" type="button" role="tab" aria-selected="true">1/2569</button>
+      <button class="tab" type="button" role="tab" aria-selected="false">2/2568</button>
+      <button class="tab" type="button" role="tab" aria-selected="false">1/2568</button>
+      <button class="tab" type="button" role="tab" aria-selected="false">สรุปสะสม</button>
+    </div>
+  </section>
+
+  <section class="container summary-grid" aria-label="สรุปผลการเรียน">
+    <div class="summary-card">
+      <span class="summary-label">GPA เทอมนี้</span>
+      <span class="summary-value">X.XX</span>
+    </div>
+    <div class="summary-card">
+      <span class="summary-label">GPAX สะสม</span>
+      <span class="summary-value">X.XX</span>
+    </div>
+    <div class="summary-card">
+      <span class="summary-label">หน่วยกิตสะสม</span>
+      <span class="summary-value">XX / XXX</span>
+    </div>
+  </section>
+
+  <section class="container grade-list" aria-label="รายวิชาและผลการเรียน">
+    <div class="grade-row grade-row--head" aria-hidden="true">
+      <span>รหัสวิชา</span>
+      <span>ชื่อวิชา</span>
+      <span>หน่วยกิต</span>
+      <span>เกรด</span>
+    </div>
+
+    <article class="grade-row">
+      <span class="grade-code" data-label="รหัสวิชา">10301231</span>
+      <span class="grade-name" data-label="ชื่อวิชา">Web Technology</span>
+      <span class="grade-credit" data-label="หน่วยกิต">3</span>
+      <span class="grade-chip grade-chip--a" data-label="เกรด">-</span>
+    </article>
+
+    <article class="grade-row">
+      <span class="grade-code" data-label="รหัสวิชา">10301305</span>
+      <span class="grade-name" data-label="ชื่อวิชา">Database Systems</span>
+      <span class="grade-credit" data-label="หน่วยกิต">3</span>
+      <span class="grade-chip grade-chip--a" data-label="เกรด">-</span>
+    </article>
+
+    <article class="grade-row">
+      <span class="grade-code" data-label="รหัสวิชา">10301410</span>
+      <span class="grade-name" data-label="ชื่อวิชา">Mobile Application Development</span>
+      <span class="grade-credit" data-label="หน่วยกิต">3</span>
+      <span class="grade-chip grade-chip--a" data-label="เกรด">-</span>
+    </article>
+
+    <article class="grade-row">
+      <span class="grade-code" data-label="รหัสวิชา">10302220</span>
+      <span class="grade-name" data-label="ชื่อวิชา">Statistics for Computing</span>
+      <span class="grade-credit" data-label="หน่วยกิต">3</span>
+      <span class="grade-chip grade-chip--a" data-label="เกรด">-</span>
+    </article>
+
+    <article class="grade-row">
+      <span class="grade-code" data-label="รหัสวิชา">10302115</span>
+      <span class="grade-name" data-label="ชื่อวิชา">Human–Computer Interaction</span>
+      <span class="grade-credit" data-label="หน่วยกิต">3</span>
+      <span class="grade-chip grade-chip--a" data-label="เกรด">-</span>
+    </article>
+
+    <article class="grade-row">
+      <span class="grade-code" data-label="รหัสวิชา">10303090</span>
+      <span class="grade-name" data-label="ชื่อวิชา">Seminar in Computer Science</span>
+      <span class="grade-credit" data-label="หน่วยกิต">1</span>
+      <span class="grade-chip grade-chip--a" data-label="เกรด">-</span>
+    </article>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p>&copy; 2569 งานทะเบียนและประมวลผล มหาวิทยาลัยแม่โจ้ </p>
+  </div>
+</footer>
+
+</body>
+</html>

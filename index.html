@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>หน้าหลัก | ระบบบริการการศึกษา</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="brand">
+      <span class="brand-mark"><img src="picture/mjulogo.png" alt="ตราสัญลักษณ์มหาวิทยาลัยแม่โจ้"></span>
+      <span class="brand-text">
+        <strong>Maejo University</strong>
+        <small>มหาวิทยาลัยแม่โจ้</small>
+      </span>
+    </a>
+
+    <input type="checkbox" id="nav-toggle" class="nav-toggle">
+    <label for="nav-toggle" class="nav-toggle-label" aria-label="เปิดเมนู">
+      <span></span><span></span><span></span>
+    </label>
+
+    <nav class="site-nav" aria-label="เมนูหลัก">
+      <ul>
+        <li><a href="index.html" aria-current="page">หน้าหลัก</a></li>
+        <li><a href="register.html">ลงทะเบียนเรียน</a></li>
+        <li><a href="grades.html">ผลการเรียน</a></li>
+      </ul>
+      <div class="user-chip">
+        <span class="avatar">น</span>
+        <div>
+          <span class="user-name">นาย/นางสาว XXXXX XXXXX</span>
+          <span class="user-id">รหัส 69xxxxxxx</span>
+          <span class="user-major">คณะ xxx | สาขา xxx</span>
+        </div>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero container">
+    <div class="hero-text">
+      <p class="eyebrow">ภาคเรียนที่ 1 ปีการศึกษา 2569</p>
+      <h1>ยินดีต้อนรับ, นักศึกษา</h1>
+      <p>ตรวจสอบสถานะการลงทะเบียน ผลการเรียน และประกาศสำคัญของภาคเรียนนี้ได้จากหน้านี้</p>
+    </div>
+    <div class="hero-status-card">
+      <dl>
+        <div>
+          <dt>สถานะนักศึกษา</dt>
+          <dd><span class="status-pill status-pill--ok">ปกติ</span></dd>
+        </div>
+        <div>
+          <dt>หน่วยกิตสะสม</dt>
+          <dd>XX หน่วยกิต</dd>
+        </div>
+        <div>
+          <dt>ค่าธรรมเนียม</dt>
+          <dd><span class="status-pill status-pill--ok">ชำระแล้ว</span></dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="container quick-actions" aria-label="เมนูลัด">
+    <h2>เมนูลัด</h2>
+    <div class="action-grid">
+      <a class="action-card" href="register.html">
+        <span class="icon" aria-hidden="true">📝</span>
+        <strong>ลงทะเบียนเรียน</strong>
+      </a>
+      <a class="action-card" href="grades.html">
+        <span class="icon" aria-hidden="true">📊</span>
+        <strong>ผลการเรียน</strong>
+      </a>
+      <a class="action-card" href="#">
+        <span class="icon" aria-hidden="true">💳</span>
+        <strong>ชำระค่าธรรมเนียม</strong>
+      </a>
+      <a class="action-card" href="#">
+        <span class="icon" aria-hidden="true">🗓️</span>
+        <strong>ตารางเรียน</strong>
+      </a>
+      <a class="action-card" href="#">
+        <span class="icon" aria-hidden="true">📅</span>
+        <strong>ปฏิทินการศึกษา</strong>
+      </a>
+      <a class="action-card" href="#">
+        <span class="icon" aria-hidden="true">☎️</span>
+        <strong>ติดต่อเจ้าหน้าที่</strong>
+      </a>
+    </div>
+  </section>
+
+  <div class="container layout-with-aside">
+    <section class="announcements" aria-label="ประกาศจากมหาวิทยาลัย">
+      <h2>ประกาศจากมหาวิทยาลัย</h2>
+      <ul class="announce-list">
+        <li class="announce-item">
+          <span class="date">XX ส.ค. 2569</span>
+          <h3>เปิดระบบลงทะเบียนเพิ่ม–ถอนรายวิชา</h3>
+          <p>นักศึกษาสามารถเพิ่มหรือถอนรายวิชาได้ตั้งแต่วันนี้ถึง XX ส.ค. 2569 ผ่านเมนูลงทะเบียนเรียน</p>
+        </li>
+        <li class="announce-item">
+          <span class="date">XX ส.ค. 2569</span>
+          <h3>กำหนดชำระค่าธรรมเนียมการศึกษา</h3>
+          <p>กรุณาชำระค่าธรรมเนียมภายในวันที่ XX ก.ย. 2569 เพื่อรักษาสถานภาพนักศึกษา</p>
+        </li>
+        <li class="announce-item">
+          <span class="date">XX ส.ค. 2569</span>
+          <h3>ปรับปรุงระบบในวันที่ XX ส.ค. 2569</h3>
+          <p>ระบบจะปิดปรับปรุงเวลา XX:XX–XX:XX น. อาจไม่สามารถเข้าใช้งานได้ชั่วคราว</p>
+        </li>
+      </ul>
+    </section>
+
+    <aside class="calendar-card" aria-label="กำหนดการสำคัญ">
+      <h2>กำหนดการสำคัญ</h2>
+      <ol class="timeline">
+        <li>
+          <span class="dot" aria-hidden="true"></span>
+          <div>
+            <p class="t-label">เพิ่ม–ถอนรายวิชา</p>
+            <p class="t-date">ถึง XX ส.ค. 2569</p>
+          </div>
+        </li>
+        <li>
+          <span class="dot" aria-hidden="true"></span>
+          <div>
+            <p class="t-label">ชำระค่าธรรมเนียม</p>
+            <p class="t-date">ถึง XX ก.ย. 2569</p>
+          </div>
+        </li>
+        <li>
+          <span class="dot" aria-hidden="true"></span>
+          <div>
+            <p class="t-label">สอบกลางภาค</p>
+            <p class="t-date">XX-XX ต.ค. 2569</p>
+          </div>
+        </li>
+      </ol>
+    </aside>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p>&copy; 2569 งานทะเบียนและประมวลผล มหาวิทยาลัยแม่โจ้ </p>
+  </div>
+</footer>
+
+</body>
+</html>

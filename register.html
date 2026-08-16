@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ลงทะเบียนเรียน | ระบบบริการการศึกษา</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="brand">
+      <span class="brand-mark"><img src="picture/mjulogo.png" alt="ตราสัญลักษณ์มหาวิทยาลัยแม่โจ้"></span>
+      <span class="brand-text">
+        <strong>Maejo University</strong>
+        <small>มหาวิทยาลัยแม่โจ้</small>
+      </span>
+    </a>
+
+    <input type="checkbox" id="nav-toggle" class="nav-toggle">
+    <label for="nav-toggle" class="nav-toggle-label" aria-label="เปิดเมนู">
+      <span></span><span></span><span></span>
+    </label>
+
+    <nav class="site-nav" aria-label="เมนูหลัก">
+      <ul>
+        <li><a href="index.html">หน้าหลัก</a></li>
+        <li><a href="register.html" aria-current="page">ลงทะเบียนเรียน</a></li>
+        <li><a href="grades.html">ผลการเรียน</a></li>
+      </ul>
+      <div class="user-chip">
+        <span class="avatar">น</span>
+        <div>
+          <span class="user-name">นาย/นางสาว XXXXX XXXXX</span>
+          <span class="user-id">รหัส 69xxxxxxx</span>
+          <span class="user-major">คณะ xxx | สาขา xxx</span>
+        </div>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="container page-head">
+    <p class="eyebrow">ภาคเรียนที่ 1 / 2569</p>
+    <h1>ลงทะเบียนเรียน</h1>
+    <p>ค้นหาและเลือกรายวิชาที่ต้องการลงทะเบียน ระบบจะตรวจสอบเงื่อนไขและหน่วยกิตให้อัตโนมัติ</p>
+  </section>
+
+  <section class="container stepper-section" aria-label="ขั้นตอนการลงทะเบียน">
+    <ol class="stepper">
+      <li class="stepper-step is-done">
+        <span class="step-num" aria-hidden="true">✓</span>
+        <span class="step-label">เลือกภาคเรียน</span>
+      </li>
+      <li class="stepper-step is-current">
+        <span class="step-num">2</span>
+        <span class="step-label">เลือกรายวิชา</span>
+      </li>
+      <li class="stepper-step">
+        <span class="step-num">3</span>
+        <span class="step-label">ตรวจสอบตารางเรียน</span>
+      </li>
+      <li class="stepper-step">
+        <span class="step-num">4</span>
+        <span class="step-label">ยืนยันการลงทะเบียน</span>
+      </li>
+    </ol>
+  </section>
+
+  <div class="container register-layout">
+    <section class="course-search" aria-label="ค้นหารายวิชา">
+      <form class="filter-bar">
+        <div class="field">
+          <label for="fac">คณะ / สาขา</label>
+          <select id="fac">
+            <option>วิทยาศาสตร์ — วิทยาการคอมพิวเตอร์</option>
+            <option>วิศวกรรมศาสตร์</option>
+            <option>บริหารธุรกิจ</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="term">ภาคเรียน</label>
+          <select id="term">
+            <option>1/2569</option>
+            <option>2/2568</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="q">ค้นหารหัส/ชื่อวิชา</label>
+          <input id="q" type="text" placeholder="เช่น 10301231 หรือ Web Technology">
+        </div>
+        <button type="submit" class="btn btn-primary">ค้นหา</button>
+      </form>
+
+      <div class="course-grid">
+        <article class="course-card">
+          <span class="code">10301231 — Sec 1</span>
+          <h3>Web Technology</h3>
+          <div class="meta">
+            <span>อ. ส--- ใจ---</span>
+            <span>จ. xx:xx–xx:xx</span>
+            <span>เหลือที่นั่ง xx/40</span>
+          </div>
+          <div class="row-end">
+            <span class="credit">3 หน่วยกิต</span>
+            <button class="btn btn-outline" type="button">เพิ่มรายวิชา</button>
+          </div>
+        </article>
+
+        <article class="course-card">
+          <span class="code">10301305 — Sec 2</span>
+          <h3>Database Systems</h3>
+          <div class="meta">
+            <span>อ. ว--- พ---</span>
+            <span>อ. xx:xx–xx:xx</span>
+            <span>เหลือที่นั่ง xx/40</span>
+          </div>
+          <div class="row-end">
+            <span class="credit">3 หน่วยกิต</span>
+            <button class="btn btn-outline" type="button">เพิ่มรายวิชา</button>
+          </div>
+        </article>
+
+        <article class="course-card">
+          <span class="code">10301410 — Sec 1</span>
+          <h3>Mobile Application Development</h3>
+          <div class="meta">
+            <span>อ. ธี--- ศ---</span>
+            <span>พ. xx:xx–xx-xx</span>
+            <span>เหลือที่นั่ง xx/35</span>
+          </div>
+          <div class="row-end">
+            <span class="credit">3 หน่วยกิต</span>
+            <button class="btn btn-outline" type="button">เพิ่มรายวิชา</button>
+          </div>
+        </article>
+
+        <article class="course-card">
+          <span class="code">10302220 — Sec 1</span>
+          <h3>Statistics for Computing</h3>
+          <div class="meta">
+            <span>อ. ก--- น----</span>
+            <span>พฤ. xx:xx–xx:xx</span>
+            <span>เหลือที่นั่ง XX/45</span>
+          </div>
+          <div class="row-end">
+            <span class="credit">3 หน่วยกิต</span>
+            <button class="btn btn-outline" type="button">เพิ่มรายวิชา</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <aside class="cart-summary" aria-label="รายวิชาที่เลือก">
+      <h2>รายวิชาที่เลือก</h2>
+      <ul class="cart-list">
+        <li>
+          <span class="c-name">Web Technology</span>
+          <span class="c-credit">3 นก.</span>
+        </li>
+        <li>
+          <span class="c-name">Database Systems</span>
+          <span class="c-credit">3 นก.</span>
+        </li>
+        <li>
+          <span class="c-name">Mobile Application Development</span>
+          <span class="c-credit">3 นก.</span>
+        </li>
+      </ul>
+      <dl class="cart-total">
+        <div style="display:flex; justify-content:space-between; width:100%;">
+          <dt>หน่วยกิตรวม</dt>
+          <dd style="margin:0;">9 หน่วยกิต</dd>
+        </div>
+      </dl>
+      <button class="btn btn-primary btn-block" type="button">ยืนยันการลงทะเบียน</button>
+    </aside>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p>&copy; 2569 งานทะเบียนและประมวลผล มหาวิทยาลัยแม่โจ้ </p>
+  </div>
+</footer>
+
+</body>
+</html>
